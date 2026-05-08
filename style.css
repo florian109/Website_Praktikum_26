@@ -1,0 +1,165 @@
+h1{
+  position: fixed;
+  top: 20px;
+  right: 400px;
+  max-width: 100%;
+height: auto;
+}
+
+h2{
+position: fixed;
+top: 60px;
+right: 550px;
+max-width: 100%;
+height: auto;
+}
+
+/* Bildergrössen */
+.picture01{ 
+  height: 240px;
+  width: 370px;
+}
+
+.picture02{
+  height: 240px;
+  width: 370px;
+}
+
+.picture03{
+  height: 240px;
+  width: 370px;
+}
+
+/* ein paar Grundeinstellungen */
+body {
+  font-family: sans serif;
+}
+
+img{
+  transition: transform; 0.5s ease;
+}
+
+img:hover{
+  transform: scale(1.06);
+  cursor: pointer;
+}
+
+img{
+  max-width: 100%;
+  height: auto;
+}
+
+/*Bilderpositionen*/
+.container-1{
+  position: fixed;
+  top: 127px;
+  left: 8px;
+}
+
+.container-2{
+  position: fixed;
+  top: 380px;
+  left: 8px;
+}
+
+.container-3{
+  position: fixed;
+  top: 633px;
+  left: 8px;
+}
+
+/*Bildbeschreibungen*/
+.bildbeschreibung-1{ 
+  position: fixed;
+  top:  300px;
+  left: 400px}
+
+.bildbeschreibung-2{
+  position: fixed;
+  top: 550px;
+  left: 400px;
+}
+
+.bildbeschreibung-3{
+  position: fixed;
+  top: 800px;
+  left: 400px ;
+}
+
+/* Darkmodeeinstellungen*/
+body.dark{
+background-color: rgb(80, 80, 80);
+color: rgb(170, 232, 253);
+}
+
+.background-layer {
+  position: fixed;
+  inset: 0;
+  background-image: url("images/layered-waves-haikei.svg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  z-index: -3;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-color: rgba(170, 232, 253,0.1);
+  z-index: -2;
+  pointer-events: none;
+}
+
+.klickbareitems{
+  position: fixed;
+  z-index: 1;
+}
+
+body.dark::before {
+  background-color: rgba(20, 20, 20, 0.1);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: rgb(80, 80, 80);
+  font-family: sans-serif;
+  transition: 1.2s;
+}
+
+body.dark {
+  color: rgb(170, 232, 253);
+}
+
+/*Buttons*/
+.gethellowrldbtn{
+  position: fixed;
+  left: 0px;
+  top: 26px;
+}
+
+.downloadbutton01{
+ position: fixed;
+  top: 345px;
+  left: 400px;
+}
+
+.downloadbutton02{
+  position: fixed;
+  top: 600px;
+  left:400px ;
+}
+
+.downloadbutton03{
+  position: fixed;
+  top: 850px;
+  left: 400px;
+}
+
+.darkmodebtn{
+  position: fixed;
+  top: 14px;
+  right: 14px;
+}
+
